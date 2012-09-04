@@ -1,10 +1,19 @@
 HealthGraphNet is a .NET library for interacting with the Runkeeper HealthGraph API.  The library is mainly comprised of "endpoint" and "model" classes.  Each endpoint class aligns itself with a subject in the HealthGraph API (eg. Fitness Activities, Weight, etc), while model classes are strongly-typed representations of the data flow to and from these endpoints.  Each endpoint implements one or more operations that affect the associated models (eg. retrieval, creation, update, delete, etc).  For the sake of flexibility, these operations are available in synchronous and asynchronous flavors.
 
-## Endpoints
+## Endpoints (strikethrough is not yet implemented)
 * AccessTokenManager and UsersEndpoint
 * ProfileEndpoint
 * SettingsEndpoint
 * FitnessActivitiesEndpoint
 * ~~StrengthTrainingActivitiesEndpoint~~
+* ~~BackgroundActivitiesEndpoint~~
+* ~~SleepEndpoint~~
+* ~~NutritionEndpoint~~
+* WeightEndpoint
+* ~~GeneralMeasurementsEndpoint~~
+* ~~DiabetesMeasurementsEndpoint~~
+* RecordsEndpoint
+* ~~StreetTeamEndpoint~~
+* ~~CommentThreadsEndpoint~~
 
 To read more about the HealthGraph API [click here](http://developer.runkeeper.com/).
