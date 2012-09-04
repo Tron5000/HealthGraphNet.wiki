@@ -9,7 +9,7 @@ HealthGraphNet is a .NET library for interacting with the Runkeeper HealthGraph 
 * ~~BackgroundActivitiesEndpoint~~
 * ~~SleepEndpoint~~
 * ~~NutritionEndpoint~~
-* WeightEndpoint
+* [WeightEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/WeightEndpoint)
 * ~~GeneralMeasurementsEndpoint~~
 * ~~DiabetesMeasurementsEndpoint~~
 * RecordsEndpoint
