@@ -16,7 +16,7 @@ To read more about the HealthGraph API [click here](http://developer.runkeeper.c
 * ~~DiabetesMeasurementsEndpoint~~
 * [RecordsEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/RecordsEndpoint)
 * ~~StreetTeamEndpoint~~
-* ~~CommentThreadsEndpoint~~
+* [CommentThreadsEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/CommentThreadsEndpoint)
 
 ## Standing on the Shoulders of Giants
 HealthGraphNet makes use of the following outstanding open source projects:
