@@ -23,7 +23,7 @@ string accessTokenToStore = tokenManager.Token.AccessToken;
 Note: The InitAccessTokenAsync method is available if you need to initialize an Access Token asynchronously.
 
 ## UsersEndpoint
-The HealthGraph API specifies that [no assumptions should be made about uris](http://developer.runkeeper.com/healthgraph/overview#navigating-healthgraph).  They are subject to change.  To that end, HealthGraph offers a [users](http://developer.runkeeper.com/healthgraph/users) endpoint to describe the current uris for interacting with subjects within the api.  The UsersModel can be populated with these uris as follows:
+The HealthGraph API specifies that [no assumptions should be made about uris](http://developer.runkeeper.com/healthgraph/overview#navigating-healthgraph).  They are subject to change.  To that end, HealthGraph offers a [users](http://developer.runkeeper.com/healthgraph/users) endpoint to describe the current uris for interacting with subjects in the api.  The UsersModel can be populated with these uris as follows:
 
 ```csharp
 var userRequest = new UsersEndpoint(TokenManager);
