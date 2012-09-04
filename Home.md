@@ -2,7 +2,7 @@ HealthGraphNet is a .NET library for interacting with the Runkeeper HealthGraph 
 
 ## Browse the Endpoints (strikethrough = not yet implemented)
 * [Getting Started with AccessTokenManager and UsersEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/Getting-Started-with-AccessTokenManager-and-UsersEndpoint)
-* ProfileEndpoint
+* [ProfileEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/ProfileEndpoint)
 * SettingsEndpoint
 * FitnessActivitiesEndpoint
 * ~~StrengthTrainingActivitiesEndpoint~~
