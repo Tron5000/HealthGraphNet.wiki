@@ -17,7 +17,7 @@ Note: The CreateWeightAsync method is available to create weight data asynchrono
 
 ## Retrieve Weight Feed
 
-A paged feed is available for browsing.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent weight measurement first. 
+A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent weight measurement first. 
 
 ```csharp
 var weightPage =  weightRequest.GetFeedPage(); 
