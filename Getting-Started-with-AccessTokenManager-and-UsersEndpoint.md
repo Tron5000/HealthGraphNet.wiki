@@ -13,12 +13,16 @@ If you don't have an Access Token, obtain an auth code from the HealthGraph auth
 var tokenManager = new AccessTokenManager(CLIENT_ID, CLIENT_SECRET, REQUEST_URI);
 tokenManager.InitAccessToken(AUTH_CODE);
 ```
-It's a good idea to store the Access Token so that it does not need to be generated every time your app is used.
+
+After you have initialized an Access Token, it's a good idea to store it so you can avoid the initialization call in the future.
 
 ```csharp
 string accessTokenToStore = tokenManager.Token.AccessToken;
 ```
 
+Note: You can also use the InitAccessTokenAsync method to initialize an Access Token asynchronously.
+
+## UsersEndpoint
 
 
 [<< Back to Wiki Home](https://github.com/Tron5000/HealthGraphNet/wiki)
