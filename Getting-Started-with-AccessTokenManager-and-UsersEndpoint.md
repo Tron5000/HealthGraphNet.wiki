@@ -1,4 +1,4 @@
-Before performing operations on any endpoints in HealthGraphNet be sure to initialize AccessTokenManager and a UsersModel objects as detailed below.
+Before performing operations on any endpoints in the HealthGraphNet library be sure to initialize AccessTokenManager and a UsersModel objects as detailed below.
 
 ## AccessTokenManager
 First, [register your application](http://developer.runkeeper.com/healthgraph/getting-started) with the HealthGraph API. This will assign you a ClientId & ClientSecret. Hold onto these values along with the RequestUri you specified during the registration process. If the user has authorized your app and you already have an Access Token then simply initialize the AccessTokenManager like this:
