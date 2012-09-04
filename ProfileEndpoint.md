@@ -1,4 +1,4 @@
-The [profile](http://developer.runkeeper.com/healthgraph/profile) endpoint is used to interact with user's identity, geographical location and fitness goals.
+The [profile](http://developer.runkeeper.com/healthgraph/profile) endpoint is used to interact with a user's identity, geographical location and fitness goals.
 
 ## Retrieve Profile
 
