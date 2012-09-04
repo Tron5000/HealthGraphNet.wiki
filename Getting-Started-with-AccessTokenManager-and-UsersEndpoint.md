@@ -7,8 +7,7 @@ First, register your application with the HealthGraph API (http://developer.runk
 
 If you don't have an Access Token, obtain an auth code from the HealthGraph authorization endpoint. Using this code, the AccessTokenManager will be used to initialize an OAuth2 access token as follows:
 
-`var tokenManager = new AccessTokenManager(CLIENT_ID, CLIENT_SECRET, REQUEST_URI);
-
-tokenManager.InitAccessToken(AUTH_CODE);`
+`var tokenManager = new AccessTokenManager(CLIENT_ID, CLIENT_SECRET, REQUEST_URI);`
+`tokenManager.InitAccessToken(AUTH_CODE);`
 
 [<< Back to Wiki Home](https://github.com/Tron5000/HealthGraphNet/wiki)
