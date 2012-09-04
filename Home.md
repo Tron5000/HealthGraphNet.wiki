@@ -20,7 +20,7 @@ To read more about the HealthGraph API [click here](http://developer.runkeeper.c
 
 ## Standing on the Shoulders of Giants
 HealthGraphNet makes use of the following outstanding open source projects:
-* [RestSharp](!http://restsharp.org/)
-* JSON.NET
-* Moq
-* NUnit
+* [RestSharp](http://restsharp.org/)
+* [Json.NET](http://json.codeplex.com/)
+* [Moq](http://code.google.com/p/moq/)
+* [NUnit](http://www.nunit.org/)
