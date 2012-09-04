@@ -32,7 +32,7 @@ var user = userRequest.GetUser();
 
 Note: The GetUserAsync method is available if you need to populate the UsersModel asynchronously.
 
-## Ready!
+## Ready to Go!
 Now that we are properly authorized (AccessTokenManager) and know where the endpoints in the HealthGraph API are located (UsersModel), we are ready to proceed.
 
 [<< Back to Wiki Home](https://github.com/Tron5000/HealthGraphNet/wiki)
