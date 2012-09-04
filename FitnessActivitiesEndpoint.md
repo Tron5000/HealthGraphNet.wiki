@@ -17,7 +17,7 @@ Note: The CreateActivityAsync method is available to create fitness activities a
 
 ## Retrieve Fitness Activities Feed
 
-There will likely be many fitness activities for any given user.  A paged feed is available for browsing.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent fitness activity first. 
+There will likely be many fitness activities for a given user.  A paged feed is available for browsing.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent fitness activity first. 
 
 ```csharp
 var activitiesPage = activitiesRequest.GetFeedPage();
