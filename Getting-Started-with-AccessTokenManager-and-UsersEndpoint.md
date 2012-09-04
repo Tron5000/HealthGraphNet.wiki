@@ -1,7 +1,7 @@
-The AccessTokenManager is used to initialize an Oauth2 authorization token, while retrieval from the UsersEndpoint yields Uri paths to each of the various endpoints in the HealthGraph API.  Before performing operations on any endpoints in HealthGraphNet be sure to initialize AccessTokenManager and a UsersModel as detailed below.
+Before performing operations on any endpoints in HealthGraphNet be sure to initialize AccessTokenManager and a UsersModel objects as detailed below.
 
 ## AccessTokenManager
-First, register your application with the HealthGraph API (http://developer.runkeeper.com/healthgraph/getting-started). This will assign you a ClientId & ClientSecret. Hold onto these values along with the RequestUri you specified during the registration process. If the user has authorized your app and you already have an Access Token then simply initialize the AccessTokenManager like this:
+First, [register your application](http://developer.runkeeper.com/healthgraph/getting-started) with the HealthGraph API. This will assign you a ClientId & ClientSecret. Hold onto these values along with the RequestUri you specified during the registration process. If the user has authorized your app and you already have an Access Token then simply initialize the AccessTokenManager like this:
 
 ```csharp
 var tokenManager = new AccessTokenManager(CLIENT_ID, CLIENT_SECRET, REQUEST_URI, ACCESS_TOKEN);
@@ -20,9 +20,19 @@ After you have initialized an Access Token, it's a good idea to store it so you 
 string accessTokenToStore = tokenManager.Token.AccessToken;
 ```
 
-Note: You can also use the InitAccessTokenAsync method to initialize an Access Token asynchronously.
+Note: The InitAccessTokenAsync method is available if you need to initialize an Access Token asynchronously.
 
 ## UsersEndpoint
+The HealthGraph API specifies that [no assumptions should be made about uris](http://developer.runkeeper.com/healthgraph/overview#navigating-healthgraph).  They are subject to change.  To that end, HealthGraph offers a [Users](http://developer.runkeeper.com/healthgraph/users) endpoint as a means to describe what uris are to be used when interacting with the various subjects within the api.  The UsersModel can be populated with these uris as follows:
 
+```csharp
+var userRequest = new UsersEndpoint(TokenManager);
+var user = userRequest.GetUser();
+```
+
+Note: The GetUserAsync method is available if you need to populate the UsersModel asynchronously.
+
+## Ready!
+Now that we are properly authorized (AccessTokenManager) and know where the endpoints in the HealthGraph API are located (UsersModel), we are ready to proceed.
 
 [<< Back to Wiki Home](https://github.com/Tron5000/HealthGraphNet/wiki)
