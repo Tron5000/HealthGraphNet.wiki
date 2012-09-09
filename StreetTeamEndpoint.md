@@ -6,7 +6,7 @@ var streetTeamRequest = new StreetTeamEndpoint(tokenManager, user);
 var uriOfStreetTeam = streetTeamRequest.CreateTeamInvitation(userIDToInvite);
 ```
 
-Note: The CreateTeamInvitationAsync method is available to create street team invitation data asynchronously.
+Note: The CreateTeamInvitationAsync method is available to create a street team invitation asynchronously.
 
 ## Retrieve Street Team Feed
 
