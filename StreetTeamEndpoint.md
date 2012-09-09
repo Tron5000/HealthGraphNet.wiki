@@ -18,7 +18,7 @@ var streetTeamPage = streetTeamRequest.GetFeedPage();
 
 Note: The GetFeedPageAsync method is available to retrieve street team feed data asynchronously.
 
-## Retrieve a Street Team
+## Retrieve a Street Team Member
 
 ```csharp
 var streetTeamDetail = streetTeamRequest.GetStreetTeam(uriOfStreetTeam); 
