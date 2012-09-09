@@ -15,7 +15,7 @@ To read more about the HealthGraph API [click here](http://developer.runkeeper.c
 * ~~GeneralMeasurementsEndpoint~~
 * ~~DiabetesMeasurementsEndpoint~~
 * [RecordsEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/RecordsEndpoint)
-* ~~StreetTeamEndpoint~~
+* [StreetTeamEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/StreetTeamEndpoint)
 * [CommentThreadsEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/CommentThreadsEndpoint)
 
 ## Standing on the Shoulders of Giants
