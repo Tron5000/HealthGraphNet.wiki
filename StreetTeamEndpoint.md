@@ -24,6 +24,6 @@ Note: The GetFeedPageAsync method is available to retrieve street team feed data
 var streetTeamDetail = streetTeamRequest.GetStreetTeam(uriOfStreetTeam); 
 ```
 
-Note: The GetStreetTeamAsync method is available to retrieve street team data asynchronously.
+Note: The GetStreetTeamAsync method is available to retrieve a street team member asynchronously.
 
 [<< Back to Wiki Home](https://github.com/Tron5000/HealthGraphNet/wiki)
