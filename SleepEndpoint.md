@@ -36,8 +36,8 @@ Note: The GetSleepAsync method is available to retrieve sleep data asynchronousl
 ## Update Sleep
 
 ```csharp
-weightDetail.Weight = 90;
-weightDetail = weightRequest.UpdateWeight(weightDetail);
+sleepDetail.Rem = 180;
+sleepDetail = sleepRequest.UpdateSleep(sleepDetail);
 ```
 
 Note: The UpdateSleepAsync method is available to update sleep data asynchronously.
