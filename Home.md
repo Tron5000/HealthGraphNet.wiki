@@ -9,7 +9,7 @@ To read more about the HealthGraph API [click here](http://developer.runkeeper.c
 * [FitnessActivitiesEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/FitnessActivitiesEndpoint)
 * ~~StrengthTrainingActivitiesEndpoint~~
 * ~~BackgroundActivitiesEndpoint~~
-* ~~SleepEndpoint~~
+* [SleepEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/SleepEndpoint)
 * ~~NutritionEndpoint~~
 * [WeightEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/WeightEndpoint)
 * ~~GeneralMeasurementsEndpoint~~
