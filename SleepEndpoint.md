@@ -1,4 +1,4 @@
-The [sleep](http://developer.runkeeper.com/healthgraph/sleep) endpoint describes sleep statistics such as the length of time spent in various stages of sleep and the number of times awoken during the night for a user.
+The [sleep](http://developer.runkeeper.com/healthgraph/sleep) endpoint describes sleep statistics such as the length of time spent in various stages of sleep and the number of times awoken during the night for a user, etc.
 
 ## Create Sleep
 ```csharp
