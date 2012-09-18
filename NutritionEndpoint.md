@@ -28,10 +28,10 @@ Note: The GetFeedPageAsync method is available to retrieve nutrition feed data a
 ## Retrieve Nutrition
 
 ```csharp
-var weightDetail = weightRequest.GetWeight(uriOfWeight); 
+var nutritionDetail = nutritionRequest.GetNutrition(uriOfNutrition);
 ```
 
-Note: The GetWeightAsync method is available to retrieve weight data asynchronously.
+Note: The GetNutritionAsync method is available to retrieve nutrition data asynchronously.
 
 ## Update a Weight
 
