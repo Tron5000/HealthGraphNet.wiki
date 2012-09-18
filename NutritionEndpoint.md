@@ -45,7 +45,7 @@ Note: The UpdateNutritionAsync method is available to update nutrition data asyn
 ## Delete Nutrition
  
 ```csharp
-nutritionRequest.DeleteWeight(uriOfNutrition);
+nutritionRequest.DeleteNutrition(uriOfNutrition);
 ```
 
 Note: The DeleteNutritionAsync method is available to delete nutrition data asynchronously.
