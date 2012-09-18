@@ -42,12 +42,12 @@ nutritionDetail = nutritionRequest.UpdateNutrition(nutritionDetail);
 
 Note: The UpdateNutritionAsync method is available to update nutrition data asynchronously.
 
-## Delete a Weight
+## Delete Nutrition
  
 ```csharp
-weightRequest.DeleteWeight(uriOfWeight);
+nutritionRequest.DeleteWeight(uriOfNutrition);
 ```
 
-Note: The DeleteWeightAsync method is available to delete weight data asynchronously.
+Note: The DeleteNutritionAsync method is available to delete nutrition data asynchronously.
 
 [<< Back to Wiki Home](https://github.com/Tron5000/HealthGraphNet/wiki)
