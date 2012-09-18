@@ -17,7 +17,7 @@ Note: The CreateNutritionAsync method is available to create nutrition data asyn
 
 ## Retrieve Nutrition Feed
 
-A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent weight measurement first. 
+A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent nutrition measurement first. 
 
 ```csharp
 var nutritionPage = nutritionRequest.GetFeedPage(); 
