@@ -33,14 +33,14 @@ var nutritionDetail = nutritionRequest.GetNutrition(uriOfNutrition);
 
 Note: The GetNutritionAsync method is available to retrieve nutrition data asynchronously.
 
-## Update a Weight
+## Update Nutrition
 
 ```csharp
-weightDetail.Weight = 90;
-weightDetail = weightRequest.UpdateWeight(weightDetail);
+nutritionDetail.Calories = 90;
+nutritionDetail = nutritionRequest.UpdateNutrition(nutritionDetail);
 ```
 
-Note: The UpdateWeightAsync method is available to update weight data asynchronously.
+Note: The UpdateNutritionAsync method is available to update nutrition data asynchronously.
 
 ## Delete a Weight
  
