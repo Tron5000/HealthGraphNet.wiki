@@ -1,0 +1,53 @@
+The [nutrition](http://developer.runkeeper.com/healthgraph/nutrition) endpoint captures statistics about a user’s diet.
+
+## Create Nutrition
+```csharp
+var nutritionNew = new NutritionNewModel
+{
+    Timestamp = DateTime.Now,
+    Calories = 100,
+    PostToFacebook = false,
+    PostToTwitter = false
+};
+var nutritionRequest = new NutritionEndpoint(tokenManager, user);
+var uriOfNutrition = nutritionRequest.CreateNutrition(nutritionNew);
+```
+
+Note: The CreateNutritionAsync method is available to create nutrition data asynchronously.
+
+## Retrieve Nutrition Feed
+
+A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent weight measurement first. 
+
+```csharp
+var nutritionPage = nutritionRequest.GetFeedPage(); 
+```
+
+Note: The GetFeedPageAsync method is available to retrieve nutrition feed data asynchronously.
+
+## Retrieve Nutrition
+
+```csharp
+var weightDetail = weightRequest.GetWeight(uriOfWeight); 
+```
+
+Note: The GetWeightAsync method is available to retrieve weight data asynchronously.
+
+## Update a Weight
+
+```csharp
+weightDetail.Weight = 90;
+weightDetail = weightRequest.UpdateWeight(weightDetail);
+```
+
+Note: The UpdateWeightAsync method is available to update weight data asynchronously.
+
+## Delete a Weight
+ 
+```csharp
+weightRequest.DeleteWeight(uriOfWeight);
+```
+
+Note: The DeleteWeightAsync method is available to delete weight data asynchronously.
+
+[<< Back to Wiki Home](https://github.com/Tron5000/HealthGraphNet/wiki)
