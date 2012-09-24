@@ -32,23 +32,23 @@ var uriOfStrengthTraining = strengthTrainingRequest.CreateActivity(strengthTrain
 
 Note: The CreateActivityAsync method is available to create strength training activities asynchronously.
 
-## Retrieve Fitness Activities Feed
+## Retrieve Strength Training Activities Feed
 
-A paged feed is available for browsing.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent fitness activity first. 
+A paged feed is available for browsing.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent strength training activity first. 
 
 ```csharp
-var activitiesPage = activitiesRequest.GetFeedPage();
+var activitiesPage = strengthTrainingRequest.GetFeedPage();
 ```
 
-Note: The GetFeedPageAsync method is available to retrieve fitness activity feed data asynchronously.
+Note: The GetFeedPageAsync method is available to retrieve strength training activity feed data asynchronously.
 
-## Retrieve a Fitness Activity
+## Retrieve a Strength Training Activity
 
 ```csharp
 var activitiesDetail = activitiesRequest.GetActivity(uriOfFitnessActivity); 
 ```
 
-Note: The GetActivityAsync method is available to retrieve fitness activities data asynchronously.
+Note: The GetActivityAsync method is available to retrieve strength training activities data asynchronously.
 
 ## Update a Fitness Activity
 
