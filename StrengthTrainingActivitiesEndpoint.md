@@ -53,18 +53,18 @@ Note: The GetActivityAsync method is available to retrieve strength training act
 ## Update a Strength Training Activity
 
 ```csharp
-activitiesDetail.Type = "Hiking";
-activitiesDetail = activitiesRequest.UpdateActivity(activitiesDetail);
+activitiesDetail.TotalCalories = 200;
+activitiesDetail = strengthTrainingRequest.UpdateActivity(activitiesDetail);
 ```
 
 Note: The UpdateActivityAsync method is available to update strength training activities data asynchronously.
 
-## Delete a Fitness Activity
+## Delete a Strength Training Activity
  
 ```csharp
-activitiesRequest.DeleteActivity(uriOfFitnessActivity);
+strengthTrainingRequest.DeleteActivity(uriOfStrengthTraining);
 ```
 
-Note: The DeleteActivityAsync method is available to delete fitness activities data asynchronously.
+Note: The DeleteActivityAsync method is available to delete strength training activities data asynchronously.
 
 [<< Back to Wiki Home](https://github.com/Tron5000/HealthGraphNet/wiki)
