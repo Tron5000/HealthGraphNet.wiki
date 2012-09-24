@@ -1,4 +1,4 @@
-The [strength training activities](http://developer.runkeeper.com/healthgraph/strength-training) endpoint describes the user's strength-related training activities.
+The [strength training activities](http://developer.runkeeper.com/healthgraph/strength-training) endpoint describes the user's strength-related workout activities.
 
 ## Create a Strength Training Activity
 ```csharp
