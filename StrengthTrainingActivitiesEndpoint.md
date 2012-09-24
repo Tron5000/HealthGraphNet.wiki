@@ -1,1 +1,70 @@
-TODO
+The [strength training activities](http://developer.runkeeper.com/healthgraph/strength-training) endpoint describes the user's strength-related training activities.
+
+## Create a Strength Training Activity
+```csharp
+var strengthTrainingNew = new StrengthTrainingActivitiesNewModel
+{
+    StartTime = DateTime.Now,
+    Notes = "Good exercise.",
+    TotalCalories = 100,
+    Exercises = new List<ExercisesModel>
+    {
+        new ExercisesModel
+        {
+            PrimaryType = "Barbell Curl",
+            PrimaryMuscleGroup = "Arms",
+            Sets = new List<SetsModel>
+            {
+                new SetsModel
+                {
+                    Weight = 100,
+                    Repetitions = 2
+                }
+            }
+        }
+    },
+    PostToFacebook = false,
+    PostToTwitter = false
+};
+var strengthTrainingRequest = new StrengthTrainingActivitiesEndpoint(tokenManager, user);
+var uriOfStrengthTraining = strengthTrainingRequest.CreateActivity(strengthTrainingNew);
+```
+
+Note: The CreateActivityAsync method is available to create strength training activities asynchronously.
+
+## Retrieve Fitness Activities Feed
+
+A paged feed is available for browsing.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent fitness activity first. 
+
+```csharp
+var activitiesPage = activitiesRequest.GetFeedPage();
+```
+
+Note: The GetFeedPageAsync method is available to retrieve fitness activity feed data asynchronously.
+
+## Retrieve a Fitness Activity
+
+```csharp
+var activitiesDetail = activitiesRequest.GetActivity(uriOfFitnessActivity); 
+```
+
+Note: The GetActivityAsync method is available to retrieve fitness activities data asynchronously.
+
+## Update a Fitness Activity
+
+```csharp
+activitiesDetail.Type = "Hiking";
+activitiesDetail = activitiesRequest.UpdateActivity(activitiesDetail);
+```
+
+Note: The UpdateActivityAsync method is available to update fitness activities data asynchronously.
+
+## Delete a Fitness Activity
+ 
+```csharp
+activitiesRequest.DeleteActivity(uriOfFitnessActivity);
+```
+
+Note: The DeleteActivityAsync method is available to delete fitness activities data asynchronously.
+
+[<< Back to Wiki Home](https://github.com/Tron5000/HealthGraphNet/wiki)
