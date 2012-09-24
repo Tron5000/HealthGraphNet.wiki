@@ -45,19 +45,19 @@ Note: The GetFeedPageAsync method is available to retrieve strength training act
 ## Retrieve a Strength Training Activity
 
 ```csharp
-var activitiesDetail = activitiesRequest.GetActivity(uriOfFitnessActivity); 
+var activitiesDetail = strengthTrainingRequest.GetActivity(uriOfStrengthTraining);
 ```
 
 Note: The GetActivityAsync method is available to retrieve strength training activities data asynchronously.
 
-## Update a Fitness Activity
+## Update a Strength Training Activity
 
 ```csharp
 activitiesDetail.Type = "Hiking";
 activitiesDetail = activitiesRequest.UpdateActivity(activitiesDetail);
 ```
 
-Note: The UpdateActivityAsync method is available to update fitness activities data asynchronously.
+Note: The UpdateActivityAsync method is available to update strength training activities data asynchronously.
 
 ## Delete a Fitness Activity
  
