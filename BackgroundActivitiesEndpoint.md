@@ -33,14 +33,14 @@ var backgroundDetail = backgroundActivitiesRequest.GetActivity(uriOfBackground);
 
 Note: The GetActivityAsync method is available to retrieve background activities data asynchronously.
 
-## Update a Weight
+## Update a Background Activity
 
 ```csharp
-weightDetail.Weight = 90;
-weightDetail = weightRequest.UpdateWeight(weightDetail);
+backgroundDetail.CaloriesBurned = 100;
+backgroundDetail = backgroundActivitiesRequest.UpdateActivity(backgroundDetail);
 ```
 
-Note: The UpdateWeightAsync method is available to update weight data asynchronously.
+Note: The UpdateActivityAsync method is available to update background activities data asynchronously.
 
 ## Delete a Weight
  
