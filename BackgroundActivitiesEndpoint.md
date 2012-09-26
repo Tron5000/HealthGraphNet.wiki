@@ -25,13 +25,13 @@ var backgroundPage = backgroundActivitiesRequest.GetFeedPage();
 
 Note: The GetFeedPageAsync method is available to retrieve background activity feed data asynchronously.
 
-## Retrieve a Weight
+## Retrieve a Background Activity
 
 ```csharp
-var weightDetail = weightRequest.GetWeight(uriOfWeight); 
+var backgroundDetail = backgroundActivitiesRequest.GetActivity(uriOfBackground); 
 ```
 
-Note: The GetWeightAsync method is available to retrieve weight data asynchronously.
+Note: The GetActivityAsync method is available to retrieve background activities data asynchronously.
 
 ## Update a Weight
 
