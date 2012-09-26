@@ -42,12 +42,12 @@ backgroundDetail = backgroundActivitiesRequest.UpdateActivity(backgroundDetail);
 
 Note: The UpdateActivityAsync method is available to update background activities data asynchronously.
 
-## Delete a Weight
+## Delete a Background Activity
  
 ```csharp
-weightRequest.DeleteWeight(uriOfWeight);
+backgroundActivitiesRequest.DeleteActivity(uriOfBackground);
 ```
 
-Note: The DeleteWeightAsync method is available to delete weight data asynchronously.
+Note: The DeleteActivityAsync method is available to delete background activities data asynchronously.
 
 [<< Back to Wiki Home](https://github.com/Tron5000/HealthGraphNet/wiki)
