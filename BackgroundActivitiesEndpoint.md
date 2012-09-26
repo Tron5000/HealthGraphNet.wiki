@@ -15,15 +15,15 @@ var uriOfBackground = backgroundActivitiesRequest.CreateActivity(backgroundNew);
 
 Note: The CreateActivityAsync method is available to create background activities data asynchronously.
 
-## Retrieve Weight Feed
+## Retrieve Background Activities Feed
 
-A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent weight measurement first. 
+A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent background activity measurement first. 
 
 ```csharp
-var weightPage =  weightRequest.GetFeedPage(); 
+var backgroundPage = backgroundActivitiesRequest.GetFeedPage(); 
 ```
 
-Note: The GetFeedPageAsync method is available to retrieve weight feed data asynchronously.
+Note: The GetFeedPageAsync method is available to retrieve background activity feed data asynchronously.
 
 ## Retrieve a Weight
 
