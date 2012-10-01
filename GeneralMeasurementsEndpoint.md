@@ -20,18 +20,18 @@ Note: The CreateMeasurementAsync method is available to create general measureme
 A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent general measurement first. 
 
 ```csharp
-var weightPage =  weightRequest.GetFeedPage(); 
+var measurementPage = measurementRequest.GetFeedPage();
 ```
 
-Note: The GetFeedPageAsync method is available to retrieve weight feed data asynchronously.
+Note: The GetFeedPageAsync method is available to retrieve general measurement feed data asynchronously.
 
-## Retrieve a Weight
+## Retrieve a General Measurement
 
 ```csharp
 var weightDetail = weightRequest.GetWeight(uriOfWeight); 
 ```
 
-Note: The GetWeightAsync method is available to retrieve weight data asynchronously.
+Note: The GetMeasurementAsync method is available to retrieve general measurement data asynchronously.
 
 ## Update a Weight
 
