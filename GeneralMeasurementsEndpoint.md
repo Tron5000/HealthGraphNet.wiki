@@ -9,7 +9,7 @@ var measurementNew = new GeneralMeasurementsNewModel
     PostToFacebook = false,
     PostToTwitter = false
 };
-var measurementRequest = new GeneralMeasurementsEndpoint(TokenManager, user);
+var measurementRequest = new GeneralMeasurementsEndpoint(tokenManager, user);
 var uriOfMeasurement = measurementRequest.CreateMeasurement(measurementNew);
 ```
 
@@ -28,19 +28,19 @@ Note: The GetFeedPageAsync method is available to retrieve general measurement f
 ## Retrieve a General Measurement
 
 ```csharp
-var weightDetail = weightRequest.GetWeight(uriOfWeight); 
+var measurementDetail = measurementRequest.GetMeasurement(uriOfMeasurement); 
 ```
 
 Note: The GetMeasurementAsync method is available to retrieve general measurement data asynchronously.
 
-## Update a Weight
+## Update a General Measurement
 
 ```csharp
 weightDetail.Weight = 90;
 weightDetail = weightRequest.UpdateWeight(weightDetail);
 ```
 
-Note: The UpdateWeightAsync method is available to update weight data asynchronously.
+Note: The UpdateGeneralMeasurementAsync method is available to update general measurement data asynchronously.
 
 ## Delete a Weight
  
