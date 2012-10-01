@@ -12,7 +12,7 @@ To read more about the HealthGraph API [click here](http://developer.runkeeper.c
 * [SleepEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/SleepEndpoint)
 * [NutritionEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/NutritionEndpoint)
 * [WeightEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/WeightEndpoint)
-* ~~GeneralMeasurementsEndpoint~~
+* [GeneralMeasurementsEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/GeneralMeasurementsEndpoint)
 * ~~DiabetesMeasurementsEndpoint~~
 * [RecordsEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/RecordsEndpoint)
 * [StreetTeamEndpoint](https://github.com/Tron5000/HealthGraphNet/wiki/StreetTeamEndpoint)
