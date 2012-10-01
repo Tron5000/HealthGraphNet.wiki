@@ -2,22 +2,22 @@ The [general measurements](http://developer.runkeeper.com/healthgraph/general-me
 
 ## Create a General Measurement
 ```csharp
-var weightNew = new WeightNewModel
+var measurementNew = new GeneralMeasurementsNewModel
 {
     Timestamp = DateTime.Now,
-    Weight = 86.1826,
+    RestingHeartrate = 100,
     PostToFacebook = false,
     PostToTwitter = false
 };
-var weightRequest = new WeightEndpoint(tokenManager, user);
-var uriOfWeight = weightRequest.CreateWeight(weightNew);
+var measurementRequest = new GeneralMeasurementsEndpoint(TokenManager, user);
+var uriOfMeasurement = measurementRequest.CreateMeasurement(measurementNew);
 ```
 
-Note: The CreateWeightAsync method is available to create weight data asynchronously.
+Note: The CreateMeasurementAsync method is available to create general measurement data asynchronously.
 
-## Retrieve Weight Feed
+## Retrieve General Measurement Feed
 
-A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent weight measurement first. 
+A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent general measurement first. 
 
 ```csharp
 var weightPage =  weightRequest.GetFeedPage(); 
