@@ -36,18 +36,18 @@ Note: The GetMeasurementAsync method is available to retrieve diabetes measureme
 ## Update a Diabetes Measurement
 
 ```csharp
-weightDetail.Weight = 90;
-weightDetail = weightRequest.UpdateWeight(weightDetail);
+measurementDetail.Triglyceride = 40;
+measurementDetail = measurementRequest.UpdateMeasurement(measurementDetail);
 ```
 
 Note: The UpdateMeasurementAsync method is available to update diabetes measurement data asynchronously.
 
-## Delete a Weight
+## Delete a Diabetes Measurement
  
 ```csharp
 weightRequest.DeleteWeight(uriOfWeight);
 ```
 
-Note: The DeleteWeightAsync method is available to delete weight data asynchronously.
+Note: The DeleteMeasurementAsync method is available to delete diabetes measurement data asynchronously.
 
 [<< Back to Wiki Home](https://github.com/Tron5000/HealthGraphNet/wiki)
