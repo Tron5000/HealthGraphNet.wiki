@@ -45,7 +45,7 @@ Note: The UpdateMeasurementAsync method is available to update diabetes measurem
 ## Delete a Diabetes Measurement
  
 ```csharp
-weightRequest.DeleteWeight(uriOfWeight);
+measurementRequest.DeleteMeasurement(uriOfMeasurement);
 ```
 
 Note: The DeleteMeasurementAsync method is available to delete diabetes measurement data asynchronously.
