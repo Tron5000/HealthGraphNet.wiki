@@ -20,18 +20,18 @@ Note: The CreateMeasurementAsync method is available to create diabetes measurem
 A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent diabetes measurement first. 
 
 ```csharp
-var weightPage =  weightRequest.GetFeedPage(); 
+var measurementPage = measurementRequest.GetFeedPage(); 
 ```
 
 Note: The GetFeedPageAsync method is available to retrieve diabetes measurement feed data asynchronously.
 
-## Retrieve a Weight
+## Retrieve a Diabetes Measurement
 
 ```csharp
 var weightDetail = weightRequest.GetWeight(uriOfWeight); 
 ```
 
-Note: The GetWeightAsync method is available to retrieve weight data asynchronously.
+Note: The GetMeasurementAsync method is available to retrieve diabetes measurement data asynchronously.
 
 ## Update a Weight
 
