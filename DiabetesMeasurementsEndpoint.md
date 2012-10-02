@@ -2,28 +2,28 @@ The [diabetes measurement](http://developer.runkeeper.com/healthgraph/diabetes) 
 
 ## Create a Diabetes Measurement
 ```csharp
-var weightNew = new WeightNewModel
+var measurementNew = new DiabetesMeasurementsNewModel
 {
     Timestamp = DateTime.Now,
-    Weight = 86.1826,
+    Insulin = 100,
     PostToFacebook = false,
     PostToTwitter = false
 };
-var weightRequest = new WeightEndpoint(tokenManager, user);
-var uriOfWeight = weightRequest.CreateWeight(weightNew);
+var measurementRequest = new DiabetesMeasurementsEndpoint(tokenManager, user);
+var uriOfMeasurement = measurementRequest.CreateMeasurement(measurementNew);
 ```
 
 Note: The CreateMeasurementAsync method is available to create diabetes measurement data asynchronously.
 
-## Retrieve Weight Feed
+## Retrieve Diabetes Measurement Feed
 
-A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent weight measurement first. 
+A paged feed is available.  Optional parameters specify page, page size and date information.  By default, the feed is ordered to show the most recent diabetes measurement first. 
 
 ```csharp
 var weightPage =  weightRequest.GetFeedPage(); 
 ```
 
-Note: The GetFeedPageAsync method is available to retrieve weight feed data asynchronously.
+Note: The GetFeedPageAsync method is available to retrieve diabetes measurement feed data asynchronously.
 
 ## Retrieve a Weight
 
