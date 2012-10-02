@@ -28,19 +28,19 @@ Note: The GetFeedPageAsync method is available to retrieve diabetes measurement 
 ## Retrieve a Diabetes Measurement
 
 ```csharp
-var weightDetail = weightRequest.GetWeight(uriOfWeight); 
+var measurementDetail = measurementRequest.GetMeasurement(uriOfMeasurement);
 ```
 
 Note: The GetMeasurementAsync method is available to retrieve diabetes measurement data asynchronously.
 
-## Update a Weight
+## Update a Diabetes Measurement
 
 ```csharp
 weightDetail.Weight = 90;
 weightDetail = weightRequest.UpdateWeight(weightDetail);
 ```
 
-Note: The UpdateWeightAsync method is available to update weight data asynchronously.
+Note: The UpdateMeasurementAsync method is available to update diabetes measurement data asynchronously.
 
 ## Delete a Weight
  
