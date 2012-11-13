@@ -2,6 +2,8 @@ HealthGraphNet is a .NET library for interacting with the Runkeeper HealthGraph 
 
 To read more about the HealthGraph API [click here](http://developer.runkeeper.com/).
 
+For additional information please refer to this [blog post](http://spinningtheweb.blogspot.com/2012/11/healthgraphnet-net-library-for.html).
+
 ## Requirements and Installation
 HealthGraphNet has been tested on **.NET 4** and ~~**MonoTouch**~~ (full MonoTouch support is still being worked on) and depends on both [Json.NET](http://json.codeplex.com/) and [RestSharp](http://restsharp.org/) libraries.  Binaries for these two dependencies (specific to the .NET and MonoTouch runtimes) may be located in the /Lib/ directory of this project.  If you're using Visual Studio, you may find it easiest to simply [download the HealthGraphNet package on NuGet](https://nuget.org/packages/HealthGraphNet). 
 
