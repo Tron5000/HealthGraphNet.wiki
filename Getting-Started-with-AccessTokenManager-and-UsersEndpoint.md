@@ -1,3 +1,6 @@
+# **DEPRECATED**
+# The information on this page is valid for 1.0 version of HealthGraphNet! Documentation for the new 2.0 version is coming soon.
+
 Before performing operations on any endpoints in the HealthGraphNet library be sure to initialize AccessTokenManager and a UsersModel objects as detailed below.
 
 ## AccessTokenManager
