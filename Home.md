@@ -26,7 +26,7 @@ If you're using Visual Studio, you may find it easiest to simply [download the H
 
 ## Standing on the Shoulders of Giants
 HealthGraphNet makes use of the following outstanding open source projects:
-* [RestSharp](https://github.com/FubarDevelopment/restsharp.portable)
+* [RestSharp.Portable](https://github.com/FubarDevelopment/restsharp.portable)
 * [Json.NET](https://github.com/JamesNK/Newtonsoft.Json)
 * [Moq](http://code.google.com/p/moq/)
 * [NUnit](http://www.nunit.org/)
